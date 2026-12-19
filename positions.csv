@@ -1,0 +1,5 @@
+entity,currency,base_currency,net_exposure_ccy,spot_rate,hedge_ratio,policy_max_loss_pct
+GCC-Treasury-DXB,USD,AED,450000,3.6725,0.50,3.0
+India-Export-Hub,USD,INR,220000,85.00,0.40,4.0
+EU-Sub-Holdings,EUR,AED,180000,4.02,0.30,3.5
+UK-Advisory-Desk,GBP,AED,120000,4.72,0.25,4.0
