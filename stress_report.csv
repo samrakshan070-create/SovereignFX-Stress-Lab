@@ -1,0 +1,13 @@
+scenario,entity,ccy,base_ccy,hedge_ratio,shock_pct,pnl_base,loss_pct_of_book,gate
+Base_Case,GCC-Treasury-DXB,USD,AED,0.50,0.0,0.00,0.00,APPROVE
+Mild_Volatility,GCC-Treasury-DXB,USD,AED,0.50,2.5,20657.81,1.25,APPROVE
+Tail_Shock,GCC-Treasury-DXB,USD,AED,0.50,8.0,66105.00,4.00,APPROVE
+Base_Case,India-Export-Hub,USD,INR,0.40,0.0,0.00,0.00,APPROVE
+Mild_Volatility,India-Export-Hub,USD,INR,0.40,2.5,280500.00,1.50,APPROVE
+Tail_Shock,India-Export-Hub,USD,INR,0.40,8.0,897600.00,4.80,APPROVE
+Base_Case,EU-Sub-Holdings,EUR,AED,0.30,0.0,0.00,0.00,APPROVE
+Mild_Volatility,EU-Sub-Holdings,EUR,AED,0.30,-4.0,-20260.80,-2.80,APPROVE
+Tail_Shock,EU-Sub-Holdings,EUR,AED,0.30,-12.0,-60782.40,-8.40,FREEZE
+Base_Case,UK-Advisory-Desk,GBP,AED,0.25,0.0,0.00,0.00,APPROVE
+Mild_Volatility,UK-Advisory-Desk,GBP,AED,0.25,-3.5,-14868.00,-2.63,APPROVE
+Tail_Shock,UK-Advisory-Desk,GBP,AED,0.25,-10.0,-42480.00,-7.50,FREEZE
